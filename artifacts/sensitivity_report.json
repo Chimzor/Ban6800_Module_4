@@ -1,0 +1,156 @@
+{
+  "scenarios": [
+    {
+      "scenario": "age -10 years",
+      "mean_delta": 0.0036677601105316966,
+      "mean_abs_delta": 0.03495913899342704,
+      "max_abs_delta": 0.18575735077202646,
+      "decision_flip_rate": 0.20025839793281655,
+      "band_change_rate": 0.00904392764857881
+    },
+    {
+      "scenario": "age -5 years",
+      "mean_delta": -0.00037085863940722346,
+      "mean_abs_delta": 0.03039766627068053,
+      "max_abs_delta": 0.11627563618502726,
+      "decision_flip_rate": 0.1731266149870801,
+      "band_change_rate": 0.00904392764857881
+    },
+    {
+      "scenario": "age +5 years",
+      "mean_delta": -0.002233567543661593,
+      "mean_abs_delta": 0.028540106556770577,
+      "max_abs_delta": 0.14317224325566105,
+      "decision_flip_rate": 0.1434108527131783,
+      "band_change_rate": 0.007751937984496124
+    },
+    {
+      "scenario": "age +10 years",
+      "mean_delta": -0.006551485172986631,
+      "mean_abs_delta": 0.033653986493690224,
+      "max_abs_delta": 0.1567339211165646,
+      "decision_flip_rate": 0.17829457364341086,
+      "band_change_rate": 0.006459948320413436
+    },
+    {
+      "scenario": "tenure -90 days",
+      "mean_delta": -0.006693545481563806,
+      "mean_abs_delta": 0.0481721274324679,
+      "max_abs_delta": 0.22092558553311487,
+      "decision_flip_rate": 0.29069767441860467,
+      "band_change_rate": 0.00904392764857881
+    },
+    {
+      "scenario": "tenure -30 days",
+      "mean_delta": -0.005524510054914947,
+      "mean_abs_delta": 0.043800933852847175,
+      "max_abs_delta": 0.2107443329351046,
+      "decision_flip_rate": 0.26098191214470284,
+      "band_change_rate": 0.003875968992248062
+    },
+    {
+      "scenario": "tenure +30 days",
+      "mean_delta": 0.0039201844581272524,
+      "mean_abs_delta": 0.04861268434048835,
+      "max_abs_delta": 0.2197296729735762,
+      "decision_flip_rate": 0.3397932816537468,
+      "band_change_rate": 0.012919896640826873
+    },
+    {
+      "scenario": "tenure +90 days",
+      "mean_delta": -0.0021012143608872195,
+      "mean_abs_delta": 0.05325748708881951,
+      "max_abs_delta": 0.22277246128578804,
+      "decision_flip_rate": 0.3423772609819121,
+      "band_change_rate": 0.012919896640826873
+    },
+    {
+      "scenario": "gender -> Male",
+      "mean_delta": 0.002339446939263291,
+      "mean_abs_delta": 0.005798188651200458,
+      "max_abs_delta": 0.04188430299038054,
+      "decision_flip_rate": 0.03359173126614987,
+      "band_change_rate": 0.003875968992248062
+    },
+    {
+      "scenario": "gender -> Female",
+      "mean_delta": -0.003512678977226376,
+      "mean_abs_delta": 0.007244724505155461,
+      "max_abs_delta": 0.039824075703675466,
+      "decision_flip_rate": 0.046511627906976744,
+      "band_change_rate": 0.002583979328165375
+    },
+    {
+      "scenario": "region -> England",
+      "mean_delta": -0.002778413274846251,
+      "mean_abs_delta": 0.009192543209554278,
+      "max_abs_delta": 0.08530226030779639,
+      "decision_flip_rate": 0.056847545219638244,
+      "band_change_rate": 0.002583979328165375
+    },
+    {
+      "scenario": "region -> Scotland",
+      "mean_delta": -0.0023200665538189624,
+      "mean_abs_delta": 0.011772763829742796,
+      "max_abs_delta": 0.07869020875007135,
+      "decision_flip_rate": 0.056847545219638244,
+      "band_change_rate": 0.002583979328165375
+    },
+    {
+      "scenario": "region -> Wales",
+      "mean_delta": 0.022607163879431548,
+      "mean_abs_delta": 0.023988300887349007,
+      "max_abs_delta": 0.09351805651141626,
+      "decision_flip_rate": 0.165374677002584,
+      "band_change_rate": 0.011627906976744186
+    },
+    {
+      "scenario": "region -> Northern Ireland",
+      "mean_delta": -0.02610755400647041,
+      "mean_abs_delta": 0.027918447225655826,
+      "max_abs_delta": 0.09738978952520688,
+      "decision_flip_rate": 0.1421188630490956,
+      "band_change_rate": 0.0012919896640826874
+    },
+    {
+      "scenario": "job_classification -> White Collar",
+      "mean_delta": -0.008998385468818,
+      "mean_abs_delta": 0.012814876115933894,
+      "max_abs_delta": 0.13832705243424132,
+      "decision_flip_rate": 0.059431524547803614,
+      "band_change_rate": 0.003875968992248062
+    },
+    {
+      "scenario": "job_classification -> Blue Collar",
+      "mean_delta": 0.0041632056017999065,
+      "mean_abs_delta": 0.013914006514427901,
+      "max_abs_delta": 0.109657548675895,
+      "decision_flip_rate": 0.09560723514211886,
+      "band_change_rate": 0.006459948320413436
+    },
+    {
+      "scenario": "job_classification -> Other",
+      "mean_delta": 0.012030502269488708,
+      "mean_abs_delta": 0.021320620290845096,
+      "max_abs_delta": 0.1286006264247892,
+      "decision_flip_rate": 0.1421188630490956,
+      "band_change_rate": 0.011627906976744186
+    }
+  ],
+  "max_mean_abs_delta": 0.05325748708881951,
+  "max_decision_flip_rate": 0.3423772609819121,
+  "psi_train_vs_test": 0.018757779052034355,
+  "psi_threshold": 0.25,
+  "psi_status": "stable",
+  "score_spread": {
+    "score_min": 0.10221421969159597,
+    "score_p05": 0.17070617570115187,
+    "score_median": 0.2511818929691333,
+    "score_p95": 0.33915950033164316,
+    "score_max": 0.4151225244638183,
+    "score_sd": 0.05199793978855028,
+    "share_within_0_05_of_base_rate": 0.6731266149870802
+  },
+  "figure": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig15_sensitivity.png",
+  "interpretation": "Robustness and usefulness are different properties. The probe is insensitive to large input changes in probability space, yet a third of decisions flip because the operating threshold sits inside the noise band. A low PSI here signals a flat model, not a stable one."
+}

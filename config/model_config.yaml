@@ -1,0 +1,60 @@
+project: BAN6800 Module 4 - Predictive Model Development & Validation Pack
+seed: 42
+
+data:
+  gold_path: data/gold_customer_profile.csv
+  raw_path: data/P6_UK_Bank_Customer_Profile.csv
+  snapshot_date: "2015-12-31"
+
+target:
+  # Business target named in Module 1 / Module 2. It has no label in the
+  # extract, so the executed target is the observed-outcome probe below.
+  business_target: twelve_month_churn
+  business_definition: >
+    A customer is a churner if their account is closed within twelve months of
+    the scoring date. Source of truth: core-banking account_closure_date, which
+    Module 3 recorded as not supplied (RAID dependency D1 / issue I2).
+  executed_target: high_value_flag
+  executed_definition: >
+    balance >= the 75th percentile of the modelling extract (Module 3 rule
+    TR-05; threshold 56,652.82 on the reference run). Used as a necessary-
+    condition probe, not as a business outcome.
+  positive_label: 1
+
+split:
+  test_size: 0.15
+  validation_size: 0.15
+  stratify: true
+
+features:
+  categorical:
+    - gender
+    - region
+    - job_classification
+  numeric:
+    - age
+    - tenure_days
+
+tuning:
+  cv_folds: 5
+  n_iter: 24
+  scoring: roc_auc
+  n_jobs: -1
+
+fairness:
+  protected_attributes:
+    - gender
+    - age_band
+    - region
+  reference_groups:
+    gender: Male
+    age_band: "35-44"
+    region: England
+  disparate_impact_lower: 0.80
+  disparate_impact_upper: 1.25
+  min_group_size: 100
+
+monitoring:
+  psi_threshold: 0.25
+  auc_floor: 0.60
+  review_cadence_days: 30

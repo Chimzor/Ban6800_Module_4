@@ -1,0 +1,102 @@
+{
+  "customer_key": {
+    "role": "identifier",
+    "reason": "Pseudonymous key; no predictive meaning and a leakage vector if the same key is used for grouping."
+  },
+  "crm_ref": {
+    "role": "identifier",
+    "reason": "Surrogate CRM reference; row identifier only."
+  },
+  "gender": {
+    "role": "feature",
+    "reason": "Protected attribute, retained as a feature exactly as Module 2 planned, and also audited for fairness."
+  },
+  "age": {
+    "role": "feature",
+    "reason": "Protected attribute, retained as numeric feature; capped at 100 by Module 3 quality gate."
+  },
+  "age_band": {
+    "role": "fairness_only",
+    "reason": "Derived from age; kept for slicing, never fed to the model (Module 3 governance note)."
+  },
+  "region": {
+    "role": "feature",
+    "reason": "Geography; also a fairness slice. Strongly coupled to age in this extract."
+  },
+  "region_code": {
+    "role": "excluded",
+    "reason": "Deterministic recode of region; adds no information and invites false importance."
+  },
+  "job_classification": {
+    "role": "feature",
+    "reason": "Socio-economic proxy; the variable Module 1 wanted to use for tailored credit products."
+  },
+  "date_joined": {
+    "role": "excluded",
+    "reason": "Temporal identifier; replaced by tenure_days so the model cannot memorise calendar dates."
+  },
+  "tenure_days": {
+    "role": "feature",
+    "reason": "snapshot_date - date_joined, floored at 0 (Module 3 TR-01)."
+  },
+  "tenure_months": {
+    "role": "excluded",
+    "reason": "Deterministic rescaling of tenure_days (TR-02); collinear duplicate."
+  },
+  "balance": {
+    "role": "leakage",
+    "reason": "The target is a quantile of balance; including it returns AUC 1.000. Excluded after the leakage experiment."
+  },
+  "balance_band": {
+    "role": "leakage",
+    "reason": "Deterministic function of balance (TR-04); a second encoding of the label."
+  },
+  "is_minor": {
+    "role": "excluded",
+    "reason": "Deterministic function of age (CQ-11); would let the model recover age exactly."
+  },
+  "marketing_eligible": {
+    "role": "excluded",
+    "reason": "Deterministic function of is_minor (TR-06); label-adjacent governance flag."
+  },
+  "high_value_flag": {
+    "role": "target",
+    "reason": "Executed target (TR-05). Never a feature."
+  },
+  "churn_label": {
+    "role": "target",
+    "reason": "Business target; 100% null in the extract, so it cannot be fitted."
+  },
+  "snapshot_date": {
+    "role": "excluded",
+    "reason": "Constant 2015-12-31 across every row."
+  },
+  "age_imputed": {
+    "role": "excluded",
+    "reason": "Quality flag derived from the age repair path; correlates with age missingness, not with the outcome."
+  },
+  "balance_imputed": {
+    "role": "leakage",
+    "reason": "Balance-derived repair flag; encodes information about the excluded outcome variable."
+  },
+  "balance_outlier": {
+    "role": "leakage",
+    "reason": "Balance-derived IQR flag; a coarse encoding of the outcome."
+  },
+  "region_population_share": {
+    "role": "excluded",
+    "reason": "External ONS constant per region; a duplicate of region with a different scale."
+  },
+  "min_group_size_ok": {
+    "role": "excluded",
+    "reason": "Constant True after the Module 3 small-group gate."
+  },
+  "recommended_product_family": {
+    "role": "excluded",
+    "reason": "Output of the Module 3 rules engine (IN-03); a post-decision artefact, not an input."
+  },
+  "human_approval_required": {
+    "role": "excluded",
+    "reason": "Constant True governance flag."
+  }
+}

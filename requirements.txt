@@ -1,0 +1,28 @@
+# Core
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+pyyaml==6.0.4
+
+# Tracking and registry
+mlflow==3.18.0
+
+# Explainability
+shap==0.51.0
+lime==0.2.0.1
+dice-ml==0.12
+
+# Fairness
+fairlearn==0.15.0
+
+# API
+fastapi==0.150.0
+uvicorn==0.54.0
+pydantic==2.14.4
+httpx==0.28.1
+
+# Visualisation and tests
+matplotlib==3.11.2
+pytest==9.2.0

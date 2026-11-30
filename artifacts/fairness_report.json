@@ -1,0 +1,235 @@
+{
+  "threshold": 0.28466426390347754,
+  "attributes": {
+    "gender": {
+      "reference_group": "Male",
+      "groups": [
+        {
+          "group": "Female",
+          "n": 366,
+          "selection_rate": 0.22404371584699453,
+          "selection_rate_ci_lower": 0.18579234972677597,
+          "selection_rate_ci_upper": 0.2677595628415301,
+          "mean_score": 0.2476162433927423,
+          "tpr": 0.3373493975903614,
+          "fpr": 0.19081272084805653,
+          "prevalence": 0.226775956284153,
+          "sample_sufficient": true,
+          "impact_ratio_vs_reference": 0.8705698672911788
+        },
+        {
+          "group": "Male",
+          "n": 408,
+          "selection_rate": 0.25735294117647056,
+          "selection_rate_ci_lower": 0.215625,
+          "selection_rate_ci_upper": 0.30153186274509797,
+          "mean_score": 0.25345378078151803,
+          "tpr": 0.2072072072072072,
+          "fpr": 0.2760942760942761,
+          "prevalence": 0.27205882352941174,
+          "sample_sufficient": true,
+          "impact_ratio_vs_reference": 1.0
+        }
+      ],
+      "demographic_parity_difference": 0.03330922532947603,
+      "demographic_parity_ratio": 0.8705698672911788,
+      "equalized_odds_difference": 0.13014219038315422,
+      "disparate_impact_ratio_min_max": 0.8705698672911788,
+      "underpowered_groups": []
+    },
+    "age_band": {
+      "reference_group": "35-44",
+      "groups": [
+        {
+          "group": "16-24",
+          "n": 51,
+          "selection_rate": 0.29411764705882354,
+          "selection_rate_ci_lower": 0.17647058823529413,
+          "selection_rate_ci_upper": 0.43137254901960786,
+          "mean_score": 0.25366289954332133,
+          "tpr": 0.2222222222222222,
+          "fpr": 0.3333333333333333,
+          "prevalence": 0.35294117647058826,
+          "sample_sufficient": false,
+          "impact_ratio_vs_reference": 1.227621483375959
+        },
+        {
+          "group": "25-34",
+          "n": 232,
+          "selection_rate": 0.24568965517241378,
+          "selection_rate_ci_lower": 0.1939655172413793,
+          "selection_rate_ci_upper": 0.30603448275862066,
+          "mean_score": 0.24704211719514965,
+          "tpr": 0.36065573770491804,
+          "fpr": 0.2046783625730994,
+          "prevalence": 0.2629310344827586,
+          "sample_sufficient": true,
+          "impact_ratio_vs_reference": 1.025487256371814
+        },
+        {
+          "group": "35-44",
+          "n": 288,
+          "selection_rate": 0.23958333333333334,
+          "selection_rate_ci_lower": 0.19444444444444445,
+          "selection_rate_ci_upper": 0.2881944444444444,
+          "mean_score": 0.25654451497862873,
+          "tpr": 0.2,
+          "fpr": 0.25112107623318386,
+          "prevalence": 0.22569444444444445,
+          "sample_sufficient": true,
+          "impact_ratio_vs_reference": 1.0
+        },
+        {
+          "group": "45-54",
+          "n": 142,
+          "selection_rate": 0.22535211267605634,
+          "selection_rate_ci_lower": 0.1619718309859155,
+          "selection_rate_ci_upper": 0.29577464788732394,
+          "mean_score": 0.2434810555039984,
+          "tpr": 0.23529411764705882,
+          "fpr": 0.2222222222222222,
+          "prevalence": 0.23943661971830985,
+          "sample_sufficient": true,
+          "impact_ratio_vs_reference": 0.9406001224739743
+        },
+        {
+          "group": "55-64",
+          "n": 61,
+          "selection_rate": 0.22950819672131148,
+          "selection_rate_ci_lower": 0.11475409836065574,
+          "selection_rate_ci_upper": 0.32827868852458975,
+          "mean_score": 0.2512619406427225,
+          "tpr": 0.25,
+          "fpr": 0.2222222222222222,
+          "prevalence": 0.26229508196721313,
+          "sample_sufficient": false,
+          "impact_ratio_vs_reference": 0.9579472558802565
+        }
+      ],
+      "demographic_parity_difference": 0.0687655343827672,
+      "demographic_parity_ratio": 0.7661971830985915,
+      "equalized_odds_difference": 0.16065573770491803,
+      "disparate_impact_ratio_min_max": 0.7661971830985915,
+      "underpowered_groups": [
+        "16-24",
+        "55-64"
+      ]
+    },
+    "region": {
+      "reference_group": "England",
+      "groups": [
+        {
+          "group": "England",
+          "n": 405,
+          "selection_rate": 0.19753086419753085,
+          "selection_rate_ci_lower": 0.16049382716049382,
+          "selection_rate_ci_upper": 0.23703703703703705,
+          "mean_score": 0.2452936446337485,
+          "tpr": 0.21978021978021978,
+          "fpr": 0.1910828025477707,
+          "prevalence": 0.22469135802469137,
+          "sample_sufficient": true,
+          "impact_ratio_vs_reference": 1.0
+        },
+        {
+          "group": "Northern Ireland",
+          "n": 52,
+          "selection_rate": 0.09615384615384616,
+          "selection_rate_ci_lower": 0.019230769230769232,
+          "selection_rate_ci_upper": 0.19230769230769232,
+          "mean_score": 0.2195180627656199,
+          "tpr": 0.0625,
+          "fpr": 0.1111111111111111,
+          "prevalence": 0.3076923076923077,
+          "sample_sufficient": false,
+          "impact_ratio_vs_reference": 0.4867788461538462
+        },
+        {
+          "group": "Scotland",
+          "n": 208,
+          "selection_rate": 0.28846153846153844,
+          "selection_rate_ci_lower": 0.23064903846153847,
+          "selection_rate_ci_upper": 0.35096153846153844,
+          "mean_score": 0.25687968031831054,
+          "tpr": 0.25,
+          "fpr": 0.30405405405405406,
+          "prevalence": 0.28846153846153844,
+          "sample_sufficient": true,
+          "impact_ratio_vs_reference": 1.4603365384615383
+        },
+        {
+          "group": "Wales",
+          "n": 109,
+          "selection_rate": 0.3853211009174312,
+          "selection_rate_ci_lower": 0.29357798165137616,
+          "selection_rate_ci_upper": 0.48623853211009177,
+          "mean_score": 0.27382430086159676,
+          "tpr": 0.5555555555555556,
+          "fpr": 0.32926829268292684,
+          "prevalence": 0.24770642201834864,
+          "sample_sufficient": true,
+          "impact_ratio_vs_reference": 1.9506880733944956
+        }
+      ],
+      "demographic_parity_difference": 0.28916725476358507,
+      "demographic_parity_ratio": 0.24954212454212454,
+      "equalized_odds_difference": 0.4930555555555556,
+      "disparate_impact_ratio_min_max": 0.24954212454212454,
+      "underpowered_groups": [
+        "Northern Ireland"
+      ]
+    }
+  },
+  "mitigation": {
+    "gender": {
+      "before": {
+        "selection_rate": 0.24160206718346253,
+        "dp_difference": 0.03330922532947603,
+        "equalized_odds_difference": 0.13014219038315422,
+        "accuracy": 0.6395348837209303
+      },
+      "after": {
+        "selection_rate": 0.5,
+        "dp_difference": 0.046648987463838054,
+        "equalized_odds_difference": 0.055121295403980974,
+        "accuracy": 0.4974160206718346
+      },
+      "note": "ThresholdOptimizer can only re-weight the scores it is given. Because the scores carry almost no signal, it trades accuracy for parity without creating discrimination-free information."
+    },
+    "age_band": {
+      "before": {
+        "selection_rate": 0.24160206718346253,
+        "dp_difference": 0.0687655343827672,
+        "equalized_odds_difference": 0.16065573770491803,
+        "accuracy": 0.6395348837209303
+      },
+      "after": {
+        "selection_rate": 0.45478036175710596,
+        "dp_difference": 0.1616732617297909,
+        "equalized_odds_difference": 0.216374269005848,
+        "accuracy": 0.537467700258398
+      },
+      "note": "ThresholdOptimizer can only re-weight the scores it is given. Because the scores carry almost no signal, it trades accuracy for parity without creating discrimination-free information."
+    },
+    "region": {
+      "before": {
+        "selection_rate": 0.24160206718346253,
+        "dp_difference": 0.28916725476358507,
+        "equalized_odds_difference": 0.4930555555555556,
+        "accuracy": 0.6395348837209303
+      },
+      "after": {
+        "selection_rate": 0.5051679586563308,
+        "dp_difference": 0.07692307692307698,
+        "equalized_odds_difference": 0.25462962962962965,
+        "accuracy": 0.5077519379844961
+      },
+      "note": "ThresholdOptimizer can only re-weight the scores it is given. Because the scores carry almost no signal, it trades accuracy for parity without creating discrimination-free information."
+    }
+  },
+  "figures": {
+    "selection_rates": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig13_fairness_selection.png",
+    "impact_ratios": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig14_fairness_impact.png"
+  },
+  "headline": "No group is disadvantaged by the probe, because the probe does not separate anyone. The fairness evidence is therefore necessary but not sufficient for release: a model with no signal cannot be shown to be either useful or harmful."
+}

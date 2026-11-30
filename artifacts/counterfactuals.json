@@ -1,0 +1,93 @@
+{
+  "available": true,
+  "query_row": 529,
+  "query_score": 0.2511429585635009,
+  "regimes": {
+    "unrestricted": {
+      "found": 0,
+      "error": "No counterfactuals found for any of the query points! Kindly check your configuration.",
+      "changes": []
+    },
+    "actionable_only": {
+      "found": 0,
+      "error": "No counterfactuals found for any of the query points! Kindly check your configuration.",
+      "changes": []
+    }
+  },
+  "unrestricted_changes_protected_attribute": 0,
+  "grid": {
+    "tested_combinations": 33,
+    "base_score": 0.2511429585635009,
+    "threshold": 0.28466426390347754,
+    "found": 13,
+    "minimal_examples": [
+      {
+        "changes": {
+          "tenure_days": {
+            "from": 84,
+            "to": 150
+          }
+        },
+        "n_changes": 1,
+        "score": 0.3472576693828903,
+        "delta": 0.09611471081938944
+      },
+      {
+        "changes": {
+          "tenure_days": {
+            "from": 84,
+            "to": 60
+          }
+        },
+        "n_changes": 1,
+        "score": 0.3279908593569122,
+        "delta": 0.0768479007934113
+      },
+      {
+        "changes": {
+          "tenure_days": {
+            "from": 84,
+            "to": 270
+          }
+        },
+        "n_changes": 1,
+        "score": 0.3187682871481586,
+        "delta": 0.0676253285846577
+      },
+      {
+        "changes": {
+          "tenure_days": {
+            "from": 84,
+            "to": 300
+          }
+        },
+        "n_changes": 1,
+        "score": 0.3187682871481586,
+        "delta": 0.0676253285846577
+      },
+      {
+        "changes": {
+          "tenure_days": {
+            "from": 84,
+            "to": 330
+          }
+        },
+        "n_changes": 1,
+        "score": 0.3187682871481586,
+        "delta": 0.0676253285846577
+      }
+    ],
+    "requires_protected_change": false,
+    "actionable_recourse_available": true
+  },
+  "tenure_moves": [
+    66,
+    -24,
+    186,
+    216,
+    246
+  ],
+  "counterfactuals_contradictory": true,
+  "actionable_recourse_available": false,
+  "verdict": "Contradictory counterfactuals: the same customer crosses the threshold by increasing tenure and by decreasing it. A rule that points both ways is noise, so there is no coherent recourse to offer."
+}

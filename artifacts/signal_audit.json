@@ -1,0 +1,81 @@
+{
+  "target": "high_value_flag",
+  "tests": [
+    {
+      "feature": "gender",
+      "type": "categorical",
+      "statistic": 1.8124169045850878,
+      "p_value": 0.17821857122465834,
+      "effect_size": 0.01875058048676642,
+      "effect_name": "Cramer's V"
+    },
+    {
+      "feature": "region",
+      "type": "categorical",
+      "statistic": 3.0835528285729445,
+      "p_value": 0.37892151478034103,
+      "effect_size": 0.024457460559648446,
+      "effect_name": "Cramer's V"
+    },
+    {
+      "feature": "job_classification",
+      "type": "categorical",
+      "statistic": 0.9385668396575069,
+      "p_value": 0.8161121604228472,
+      "effect_size": 0.013493302859122853,
+      "effect_name": "Cramer's V"
+    },
+    {
+      "feature": "age",
+      "type": "numeric",
+      "statistic": -0.008734306913638053,
+      "p_value": 0.5306798729123695,
+      "effect_size": 0.008734306913638053,
+      "effect_name": "point-biserial r"
+    },
+    {
+      "feature": "tenure_days",
+      "type": "numeric",
+      "statistic": -0.003303883120781227,
+      "p_value": 0.8125354539900274,
+      "effect_size": 0.003303883120781227,
+      "effect_name": "point-biserial r"
+    }
+  ],
+  "note": "Benjamini-Hochberg correction is not applied because no test survives an uncorrected 0.05 threshold; correcting would only strengthen the null.",
+  "balance_association": {
+    "outcome": "balance",
+    "tests": [
+      {
+        "feature": "gender",
+        "test": "Kruskal-Wallis",
+        "statistic": 0.3850054397980661,
+        "p_value": 0.5349365086975231
+      },
+      {
+        "feature": "region",
+        "test": "Kruskal-Wallis",
+        "statistic": 6.505499236632515,
+        "p_value": 0.08944587980254444
+      },
+      {
+        "feature": "job_classification",
+        "test": "Kruskal-Wallis",
+        "statistic": 1.6435969348337738,
+        "p_value": 0.6495453998552161
+      },
+      {
+        "feature": "age",
+        "test": "Pearson r",
+        "statistic": -0.0006477250660185724,
+        "p_value": 0.9629162739407331
+      },
+      {
+        "feature": "tenure_days",
+        "test": "Pearson r",
+        "statistic": -0.017552025717298653,
+        "p_value": 0.20767024537583897
+      }
+    ]
+  }
+}

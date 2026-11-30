@@ -1,0 +1,313 @@
+{
+  "global": {
+    "additivity_max_error": 3.3306690738754696e-15,
+    "top_features": [
+      {
+        "feature": "tenure_days",
+        "mean_abs_shap": 0.16537593100652884,
+        "rank": 1
+      },
+      {
+        "feature": "age",
+        "mean_abs_shap": 0.09255459442030683,
+        "rank": 2
+      },
+      {
+        "feature": "job_classification_White Collar",
+        "mean_abs_shap": 0.03966065544791774,
+        "rank": 3
+      },
+      {
+        "feature": "region_Wales",
+        "mean_abs_shap": 0.03318003237072291,
+        "rank": 4
+      },
+      {
+        "feature": "gender_Male",
+        "mean_abs_shap": 0.02075137142762986,
+        "rank": 5
+      },
+      {
+        "feature": "job_classification_Other",
+        "mean_abs_shap": 0.01704749100147946,
+        "rank": 6
+      },
+      {
+        "feature": "region_Northern Ireland",
+        "mean_abs_shap": 0.012528330666270852,
+        "rank": 7
+      },
+      {
+        "feature": "region_Scotland",
+        "mean_abs_shap": 0.012019512453207143,
+        "rank": 8
+      },
+      {
+        "feature": "job_classification_Unknown",
+        "mean_abs_shap": 0.0,
+        "rank": 9
+      }
+    ],
+    "rank_stability_spearman_mean": 0.75,
+    "rank_stability_spearman_min": 0.5666666666666667,
+    "stability_method": "Refit on five bootstrap samples of the training set.",
+    "figures": {
+      "summary": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig7_shap_summary.png",
+      "importance": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig8_shap_importance.png",
+      "dependence": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig9_shap_dependence.png"
+    },
+    "interpretation": "SHAP values are numerically valid (the additivity error is at floating-point precision). The refit rank correlation describes whether the same feature ranking survives a different training draw; the effect magnitudes describe how much the ranking is worth in the first place."
+  },
+  "local": {
+    "cases": {
+      "highest_score": 744,
+      "median_score": 287,
+      "lowest_score": 473
+    },
+    "shap_values": {
+      "highest_score": {
+        "gender_Male": -0.017441346029877534,
+        "region_Northern Ireland": 0.0017374030119314942,
+        "region_Scotland": -0.004263746263874809,
+        "region_Wales": -0.024364843580682582,
+        "job_classification_Other": 0.0008863953392101603,
+        "job_classification_Unknown": 0.0,
+        "job_classification_White Collar": 0.142631304622935,
+        "age": 0.2718443453189232,
+        "tenure_days": 0.4045912792820455
+      },
+      "median_score": {
+        "gender_Male": -0.0072851750651262565,
+        "region_Northern Ireland": 0.00624138669308754,
+        "region_Scotland": -0.004263746263874809,
+        "region_Wales": 0.11151347029696422,
+        "job_classification_Other": -0.006200773520375563,
+        "job_classification_Unknown": 0.0,
+        "job_classification_White Collar": 0.011625597093564623,
+        "age": 0.07934479709876593,
+        "tenure_days": -0.16463786695245897
+      },
+      "lowest_score": {
+        "gender_Male": 0.041564723456990714,
+        "region_Northern Ireland": 0.00624138669308754,
+        "region_Scotland": 0.03336834986775659,
+        "region_Wales": -0.008232051956739261,
+        "job_classification_Other": -0.05823582927969437,
+        "job_classification_Unknown": 0.0,
+        "job_classification_White Collar": 0.014554349396021312,
+        "age": -0.3252536186595556,
+        "tenure_days": -0.7584185362098989
+      }
+    },
+    "lime_values": {
+      "highest_score": [
+        {
+          "feature": "job_classification_White Collar",
+          "weight": -0.006280444127365775
+        },
+        {
+          "feature": "region_Wales",
+          "weight": 0.005677927301673242
+        },
+        {
+          "feature": "gender_Male",
+          "weight": 0.0042806875137443
+        },
+        {
+          "feature": "tenure_days",
+          "weight": -0.0029029910475023564
+        },
+        {
+          "feature": "age",
+          "weight": -0.0022938685913039083
+        },
+        {
+          "feature": "job_classification_Other",
+          "weight": -0.001579222391598372
+        },
+        {
+          "feature": "region_Northern Ireland",
+          "weight": -0.0011149415951235166
+        },
+        {
+          "feature": "region_Scotland",
+          "weight": 0.0010436612203951884
+        }
+      ],
+      "median_score": [
+        {
+          "feature": "region_Wales",
+          "weight": 0.008060773090084135
+        },
+        {
+          "feature": "gender_Male",
+          "weight": 0.004064101418255813
+        },
+        {
+          "feature": "age",
+          "weight": -0.0038287515879986897
+        },
+        {
+          "feature": "job_classification_Other",
+          "weight": 0.003757724476573018
+        },
+        {
+          "feature": "job_classification_White Collar",
+          "weight": -0.0035542528217489496
+        },
+        {
+          "feature": "tenure_days",
+          "weight": 0.0015890465197465088
+        },
+        {
+          "feature": "region_Scotland",
+          "weight": 0.000780688974828571
+        },
+        {
+          "feature": "region_Northern Ireland",
+          "weight": 0.0006267842531319813
+        }
+      ],
+      "lowest_score": [
+        {
+          "feature": "job_classification_White Collar",
+          "weight": -0.006377877631425842
+        },
+        {
+          "feature": "gender_Male",
+          "weight": 0.0037390121934775342
+        },
+        {
+          "feature": "region_Wales",
+          "weight": 0.0030077867696569906
+        },
+        {
+          "feature": "tenure_days",
+          "weight": 0.0029350216318471357
+        },
+        {
+          "feature": "job_classification_Other",
+          "weight": 0.0027033859140069756
+        },
+        {
+          "feature": "job_classification_Unknown",
+          "weight": 0.001820033990710004
+        },
+        {
+          "feature": "region_Scotland",
+          "weight": -0.001592877338668831
+        },
+        {
+          "feature": "age",
+          "weight": -0.0003765865335039037
+        }
+      ]
+    },
+    "shap_lime_rank_agreement": [
+      -0.9047619047619048,
+      -0.261904761904762,
+      -0.07142857142857144
+    ]
+  },
+  "local_figures": {
+    "highest_score": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig11_shap_waterfall_highest_score.png",
+    "median_score": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig11_shap_waterfall_median_score.png",
+    "lowest_score": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig11_shap_waterfall_lowest_score.png",
+    "lime_highest_score": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig12_lime_highest_score.png",
+    "lime_median_score": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig12_lime_median_score.png",
+    "lime_lowest_score": "/Users/mac/Documents/workstation/2026/work/vision/module 4/BAN6800_Module4_Model_Validation/artifacts/figures/fig12_lime_lowest_score.png"
+  },
+  "counterfactuals": {
+    "available": true,
+    "query_row": 529,
+    "query_score": 0.2511429585635009,
+    "regimes": {
+      "unrestricted": {
+        "found": 0,
+        "error": "No counterfactuals found for any of the query points! Kindly check your configuration.",
+        "changes": []
+      },
+      "actionable_only": {
+        "found": 0,
+        "error": "No counterfactuals found for any of the query points! Kindly check your configuration.",
+        "changes": []
+      }
+    },
+    "unrestricted_changes_protected_attribute": 0,
+    "grid": {
+      "tested_combinations": 33,
+      "base_score": 0.2511429585635009,
+      "threshold": 0.28466426390347754,
+      "found": 13,
+      "minimal_examples": [
+        {
+          "changes": {
+            "tenure_days": {
+              "from": 84,
+              "to": 150
+            }
+          },
+          "n_changes": 1,
+          "score": 0.3472576693828903,
+          "delta": 0.09611471081938944
+        },
+        {
+          "changes": {
+            "tenure_days": {
+              "from": 84,
+              "to": 60
+            }
+          },
+          "n_changes": 1,
+          "score": 0.3279908593569122,
+          "delta": 0.0768479007934113
+        },
+        {
+          "changes": {
+            "tenure_days": {
+              "from": 84,
+              "to": 270
+            }
+          },
+          "n_changes": 1,
+          "score": 0.3187682871481586,
+          "delta": 0.0676253285846577
+        },
+        {
+          "changes": {
+            "tenure_days": {
+              "from": 84,
+              "to": 300
+            }
+          },
+          "n_changes": 1,
+          "score": 0.3187682871481586,
+          "delta": 0.0676253285846577
+        },
+        {
+          "changes": {
+            "tenure_days": {
+              "from": 84,
+              "to": 330
+            }
+          },
+          "n_changes": 1,
+          "score": 0.3187682871481586,
+          "delta": 0.0676253285846577
+        }
+      ],
+      "requires_protected_change": false,
+      "actionable_recourse_available": true
+    },
+    "tenure_moves": [
+      66,
+      -24,
+      186,
+      216,
+      246
+    ],
+    "counterfactuals_contradictory": true,
+    "actionable_recourse_available": false,
+    "verdict": "Contradictory counterfactuals: the same customer crosses the threshold by increasing tenure and by decreasing it. A rule that points both ways is noise, so there is no coherent recourse to offer."
+  }
+}
